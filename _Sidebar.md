@@ -7,6 +7,7 @@
 - [[Dashboard Reference]]
 
 ### AngularJS Study
+- [[Introduction]]
 - [[Directive/Filter]]
 - [[Service]]
 - [[Route]]
