@@ -8,7 +8,9 @@
 - [[meeting 20151101]]
 - [[meeting 20151102]]
 - [[meeting 20151110]]
+- [[meeting 20151118]]
 - [[CodingConvention]]
+
 
 ### 회의준비
 - [[Dashboard Reference]]
