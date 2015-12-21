@@ -12,6 +12,7 @@
 - [[meeting 20151118]]
 - [[meeting 20151119]]
 - [[meeting 20151206]]
+- [[meeting 20151221]]
 - [[CodingConvention]]
 
 
